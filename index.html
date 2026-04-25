@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaFlow — Platform Orkestrasi Modern</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+
+      <!-- Logo -->
+      <a href="#" class="navbar__logo">
+        <span class="logo-mark">⬡</span>
+        NexaFlow
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="navbar__toggle" id="navToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Menu -->
+      <nav class="navbar__menu" id="navMenu">
+        <a href="#platform" class="navbar__link">Platform</a>
+        <a href="#fitur" class="navbar__link">Fitur</a>
+        <a href="#infrastruktur" class="navbar__link">Infrastruktur</a>
+        <a href="#" class="navbar__link">Harga</a>
+        <a href="#" class="navbar__link">Dokumentasi</a>
+      </nav>
+
+      <!-- CTA -->
+      <div class="navbar__actions">
+        <a href="#" class="btn btn--ghost">Masuk</a>
+        <a href="#" class="btn btn--primary">Mulai Gratis</a>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="beranda">
+      <!-- Latar belakang dekoratif -->
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__grid"></div>
+      </div>
+
+      <div class="container hero__inner">
+
+        <!-- Badge atas -->
+        <div class="hero__badge">
+          <span class="badge__dot"></span>
+          Baru: Dukungan Edge Runtime v3.0 →
+        </div>
+
+        <!-- Heading utama -->
+        <h1 class="hero__heading">
+          Deploy Lebih Cepat.<br />
+          <span class="text-gradient">Skalakan Lebih Jauh.</span>
+        </h1>
+
+        <!-- Deskripsi -->
+        <p class="hero__desc">
+          NexaFlow adalah platform orkestrasi cloud generasi berikutnya.
+          Bangun, deploy, dan pantau aplikasi Anda dengan pipeline otomatis,
+          observabilitas penuh, dan infrastruktur yang siap enterprise.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero__cta">
+          <a href="#" class="btn btn--primary btn--lg">
+            Mulai Gratis
+            <svg class="btn__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h12M10 4l6 6-6 6"/></svg>
+          </a>
+          <a href="#" class="btn btn--outline btn--lg">
+            Lihat Demo
+          </a>
+        </div>
+
+        <!-- Stats mini -->
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <strong>40ms</strong><span>Rata-rata latensi</span>
+          </div>
+          <div class="hero__divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <strong>99.99%</strong><span>Uptime SLA</span>
+          </div>
+          <div class="hero__divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <strong>180+</strong><span>Region edge</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SOCIAL PROOF SECTION
+    ============================================================ -->
+    <section class="social-proof" id="social-proof">
+      <div class="container">
+
+        <p class="social-proof__label">
+          Dipercaya oleh tim teknologi terbaik di seluruh dunia
+        </p>
+
+        <!-- Logo placeholder (teks stilistis) -->
+        <div class="social-proof__logos">
+          <span class="logo-item">Tokopedia</span>
+          <span class="logo-item">Gojek</span>
+          <span class="logo-item">Traveloka</span>
+          <span class="logo-item">OVO</span>
+          <span class="logo-item">Bukalapak</span>
+          <span class="logo-item">Dana</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PLATFORM OVERVIEW SECTION
+    ============================================================ -->
+    <section class="platform" id="platform">
+      <div class="container platform__inner">
+
+        <!-- Kiri: teks -->
+        <div class="platform__text">
+          <span class="section-tag">Platform</span>
+          <h2 class="section-heading">
+            Satu Platform.<br />Semua yang Anda Butuhkan.
+          </h2>
+          <p class="section-desc">
+            Dari penulisan kode pertama hingga deployment skala jutaan pengguna —
+            NexaFlow menyatukan seluruh alur kerja pengembangan dalam satu dasbor
+            yang kohesif dan intuitif.
+          </p>
+
+          <ul class="platform__list">
+            <li class="platform__item">
+              <span class="item__icon">✦</span>
+              Pipeline CI/CD otomatis dengan zero-config
+            </li>
+            <li class="platform__item">
+              <span class="item__icon">✦</span>
+              Observabilitas real-time dengan tracing terdistribusi
+            </li>
+            <li class="platform__item">
+              <span class="item__icon">✦</span>
+              Rollback instan ke versi manapun
+            </li>
+            <li class="platform__item">
+              <span class="item__icon">✦</span>
+              Manajemen secret & environment terpusat
+            </li>
+          </ul>
+
+          <a href="#" class="btn btn--primary btn--md">Jelajahi Platform</a>
+        </div>
+
+        <!-- Kanan: mockup terminal -->
+        <div class="platform__visual">
+          <div class="terminal">
+            <div class="terminal__bar">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+              <span class="terminal__title">nexaflow deploy</span>
+            </div>
+            <div class="terminal__body">
+              <p><span class="t-prompt">$</span> nexaflow deploy --prod</p>
+              <p class="t-dim">◎ Mendeteksi framework... <span class="t-ok">Next.js 14</span></p>
+              <p class="t-dim">◎ Build berhasil <span class="t-ok">✓ 12.4s</span></p>
+              <p class="t-dim">◎ Upload ke edge... <span class="t-ok">✓ 3.1s</span></p>
+              <p class="t-dim">◎ Propagasi global... <span class="t-ok">✓ 180 region</span></p>
+              <p>&nbsp;</p>
+              <p class="t-success">🚀 Live: https://app.nexaflow.io</p>
+              <p class="t-dim t-blink">█</p>
+            </div>
+          </div>
+
+          <!-- Badge di atas terminal -->
+          <div class="terminal__badge">
+            <span class="badge__dot badge__dot--green"></span>
+            Deployment selesai dalam 15.5 detik
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FEATURES SECTION
+    ============================================================ -->
+    <section class="features" id="fitur">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">Fitur</span>
+          <h2 class="section-heading centered">
+            Dibangun untuk Developer<br />yang Menuntut Lebih
+          </h2>
+          <p class="section-desc centered">
+            Setiap fitur dirancang dengan mempertimbangkan developer experience —
+            cepat di setup, powerful di produksi.
+          </p>
+        </div>
+
+        <!-- 4 feature cards -->
+        <div class="features__grid">
+
+          <!-- Card 1 -->
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3 class="feature-card__title">Edge Deployment</h3>
+            <p class="feature-card__desc">
+              Deploy ke 180+ lokasi edge secara global dalam hitungan detik.
+              Pengguna Anda menerima respons dari server terdekat, setiap saat.
+            </p>
+            <a href="#" class="feature-card__link">
+              Pelajari lebih →
+            </a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <h3 class="feature-card__title">Observabilitas Penuh</h3>
+            <p class="feature-card__desc">
+              Log terpusat, distributed tracing, dan alert otomatis.
+              Ketahui masalah sebelum pengguna Anda menyadarinya.
+            </p>
+            <a href="#" class="feature-card__link">
+              Pelajari lebih →
+            </a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="feature-card__title">Keamanan Enterprise</h3>
+            <p class="feature-card__desc">
+              SSO, audit log, RBAC, enkripsi data at-rest & in-transit.
+              Kompliants dengan SOC 2 Type II dan ISO 27001.
+            </p>
+            <a href="#" class="feature-card__link">
+              Pelajari lebih →
+            </a>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="feature-card__title">Developer API</h3>
+            <p class="feature-card__desc">
+              REST & GraphQL API lengkap dengan SDK untuk semua bahasa populer.
+              Integrasikan NexaFlow ke dalam workflow Anda yang sudah ada.
+            </p>
+            <a href="#" class="feature-card__link">
+              Pelajari lebih →
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         INFRASTRUCTURE SECTION
+    ============================================================ -->
+    <section class="infra" id="infrastruktur">
+      <div class="container infra__inner">
+
+        <!-- Kanan: teks -->
+        <div class="infra__text">
+          <span class="section-tag">Infrastruktur</span>
+          <h2 class="section-heading">
+            Infrastruktur yang<br />
+            <span class="text-gradient">Tidak Pernah Tidur</span>
+          </h2>
+          <p class="section-desc">
+            Dibangun di atas jaringan multi-cloud dengan redundansi penuh.
+            Arsitektur kami memastikan zero downtime bahkan saat traffic
+            melonjak drastis.
+          </p>
+
+          <!-- Stats grid -->
+          <div class="infra__stats">
+            <div class="infra__stat">
+              <strong>12B+</strong>
+              <span>Request per bulan</span>
+            </div>
+            <div class="infra__stat">
+              <strong>5ms</strong>
+              <span>P99 global latency</span>
+            </div>
+            <div class="infra__stat">
+              <strong>500k+</strong>
+              <span>Developer aktif</span>
+            </div>
+            <div class="infra__stat">
+              <strong>3x</strong>
+              <span>Lebih hemat biaya</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kiri: visual peta -->
+        <div class="infra__visual">
+          <div class="globe-card">
+            <div class="globe-card__header">
+              <span class="badge__dot badge__dot--green"></span>
+              <span>Jaringan Global Aktif</span>
+            </div>
+
+            <!-- Titik-titik "region" dekoratif -->
+            <div class="globe-map" aria-hidden="true">
+              <div class="globe-bg"></div>
+
+              <div class="region-dot" style="top:35%;left:18%">
+                <span class="region-ping"></span>
+              </div>
+              <div class="region-dot" style="top:30%;left:47%">
+                <span class="region-ping"></span>
+              </div>
+              <div class="region-dot" style="top:40%;left:70%">
+                <span class="region-ping"></span>
+              </div>
+              <div class="region-dot" style="top:62%;left:55%">
+                <span class="region-ping"></span>
+              </div>
+              <div class="region-dot" style="top:55%;left:82%">
+                <span class="region-ping"></span>
+              </div>
+              <div class="region-dot" style="top:25%;left:28%">
+                <span class="region-ping"></span>
+              </div>
+            </div>
+
+            <div class="globe-card__footer">
+              <span>180 region aktif</span>
+              <span class="t-ok">↑ 99.99% uptime</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CALL TO ACTION SECTION
+    ============================================================ -->
+    <section class="cta-section">
+      <div class="container">
+
+        <div class="cta-box">
+          <!-- Dekorasi -->
+          <div class="cta-box__bg" aria-hidden="true">
+            <div class="cta-orb cta-orb--1"></div>
+            <div class="cta-orb cta-orb--2"></div>
+          </div>
+
+          <div class="cta-box__content">
+            <h2 class="cta-box__heading">
+              Siap Memulai?
+            </h2>
+            <p class="cta-box__desc">
+              Bergabunglah dengan 500.000+ developer yang sudah membangun masa depan
+              bersama NexaFlow. Gratis selamanya untuk proyek personal.
+            </p>
+            <div class="cta-box__actions">
+              <a href="#" class="btn btn--white btn--lg">
+                Mulai Gratis Sekarang
+                <svg class="btn__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h12M10 4l6 6-6 6"/></svg>
+              </a>
+              <a href="#" class="btn btn--ghost-white btn--lg">Hubungi Sales</a>
+            </div>
+            <p class="cta-box__note">
+              Tidak perlu kartu kredit · Setup dalam 5 menit · Support 24/7
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <!-- Logo & deskripsi -->
+      <div class="footer__brand">
+        <a href="#" class="navbar__logo">
+          <span class="logo-mark">⬡</span>
+          NexaFlow
+        </a>
+        <p class="footer__tagline">
+          Platform orkestrasi cloud untuk tim modern.
+          Deploy lebih cepat, skalakan lebih jauh.
+        </p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="GitHub">GH</a>
+          <a href="#" class="social-link" aria-label="Twitter">TW</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">LI</a>
+          <a href="#" class="social-link" aria-label="Discord">DC</a>
+        </div>
+      </div>
+
+      <!-- Kolom navigasi -->
+      <div class="footer__col">
+        <h4 class="footer__col-title">Produk</h4>
+        <a href="#" class="footer__link">Edge Network</a>
+        <a href="#" class="footer__link">CI/CD Pipeline</a>
+        <a href="#" class="footer__link">Observabilitas</a>
+        <a href="#" class="footer__link">Storage</a>
+        <a href="#" class="footer__link">Functions</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Developer</h4>
+        <a href="#" class="footer__link">Dokumentasi</a>
+        <a href="#" class="footer__link">API Reference</a>
+        <a href="#" class="footer__link">Changelog</a>
+        <a href="#" class="footer__link">Status</a>
+        <a href="#" class="footer__link">Open Source</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Perusahaan</h4>
+        <a href="#" class="footer__link">Tentang Kami</a>
+        <a href="#" class="footer__link">Blog</a>
+        <a href="#" class="footer__link">Karir</a>
+        <a href="#" class="footer__link">Privasi</a>
+        <a href="#" class="footer__link">Ketentuan</a>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2025 NexaFlow, Inc. Hak cipta dilindungi.</p>
+        <p>Dibuat dengan ♥ untuk developer Indonesia</p>
+      </div>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
